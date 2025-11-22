@@ -1,0 +1,39 @@
+.latest-container {
+  text-transform: capitalize;
+  padding: .4rem;
+}
+.latest-recomendations {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.latest {
+  width: 134px;
+  height: 120px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  transition: all ease-in-out 0.4s;
+  background: red;
+}
+.latest img {
+  width: 100%;
+}
+.latest-details {
+  position: absolute;
+  top: 10%;
+  background: #1414147e;
+  backdrop-filter: blur(3px);
+  width: 100%;
+  height: 20rem;
+  padding: 0.3rem;
+  transition: all ease-in 0.4s;
+}
+.latest-details p {
+  font-size: 0.5rem;
+}
+.latest:hover {
+  transform: scale(1.1);
+}

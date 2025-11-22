@@ -1,0 +1,17 @@
+:root {
+  --bg-color: rgb(17, 17, 17);
+}
+.container {
+  background: var(--bg-color);
+  /* height: 100vh; */
+  width: 900px;
+  color: #fff;
+  border-bottom-right-radius: 0.8rem;
+  border-bottom-left-radius: 0.8rem;
+}
+.body {
+  display: flex;
+  /* align-items: center; */
+  /* gap: 1rem; */
+  /* padding: 1rem; */
+}

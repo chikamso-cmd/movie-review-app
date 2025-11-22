@@ -1,0 +1,106 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+:root {
+  --bg-color: rgb(17, 17, 17);
+  --btn-red: rgb(133, 27, 17);
+  --star: rgb(255, 242, 0);
+  --grey: rgb(60, 60, 60);
+  --white: rgb(225, 225, 225);
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navcontent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  background: var(--bg-color);
+  padding: 0 1rem;
+  gap: 0.7rem;
+  color: var(--white);
+  font-size: 1rem;
+  min-width: 800px;
+  width: 900px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--grey);
+}
+.logo {
+  width: 10rem;
+  overflow: hidden;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+.logo img {
+  width: 30%;
+}
+.navlinks {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  /* width: 100%; */
+}
+.navlinks nav ul {
+  display: flex;
+  align-items: center;
+  /* gap: 1rem; */
+}
+.navlinks nav ul li {
+  list-style: none;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: ease-in 0.3s;
+  padding: 0.2rem 1rem;
+}
+.profile {
+  display: flex;
+  gap: 1rem;
+}
+.active {
+  background: var(--white);
+  color: var(--grey);
+  border-radius: 50px;
+}
+.search {
+  width: 16%;
+  display: flex;
+  align-items: center;
+  /* background: red; */
+  position: relative;
+}
+.search span {
+  padding: 0.2rem;
+  top: 0.3rem;
+  right: .2rem;
+  position: absolute;
+  width: 2.5rem;
+  cursor: pointer;
+  font-size: 1.4rem;
+  background: var(--grey);
+  /* background: red; */
+  border-radius: 50px;
+}
+.search input {
+  width: 100%;
+  border-radius: 50px;
+  padding-right: 2rem;
+  padding-left:.6rem;
+  padding-top: .6rem;
+  padding-bottom: .6rem;
+  border: 0;
+  background-color: var(--grey);
+  color: var(--white);
+}
+.search input::placeholder {
+  color: var(--white);
+  text-transform: capitalize;
+  font-weight: 600;
+  /* text-align: center; */
+}
