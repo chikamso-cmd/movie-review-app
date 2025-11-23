@@ -34,61 +34,63 @@ const Sidebar = () => {
 
       <div className="top-rated">
         <h4>top rated</h4>
-        <div className="rate-content">
-          <figure>
-            <img src={avatar} alt=" john wick" />
-            <figcaption>
-              <h5>Avatar 4</h5>
-              <p>Lorem, ipsum dolor.</p>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-            </figcaption>
-          </figure>
-        </div>
-        <div className="rate-content">
-          <figure>
-            <img src={damsel} alt=" john wick" />
-            <figcaption>
-              <h5>damsel "the sequal"</h5>
-              <p>Lorem, ipsum dolor.</p>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-            </figcaption>
-          </figure>
-        </div>
-        <div className="rate-content">
-          <figure>
-            <img src={biggame} alt=" john wick" />
-            <figcaption>
-              <h5>big game</h5>
-              <p>Lorem, ipsum dolor.</p>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-            </figcaption>
-          </figure>
-        </div>
-        <div className="rate-content">
-          <figure>
-            <img src={the_greatwall} alt=" john wick" />
-            <figcaption>
-              <h5>the great wall s02</h5>
-              <p>Lorem, ipsum dolor.</p>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-              <span className="material-symbols-outlined star">star</span>
-            </figcaption>
-          </figure>
+        <div className="rates-container">
+          <div className="rate-content">
+            <figure>
+              <img src={avatar} alt=" john wick" />
+              <figcaption>
+                <h5>Avatar 4</h5>
+                <p>Lorem, ipsum dolor.</p>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div className="rate-content">
+            <figure>
+              <img src={damsel} alt=" john wick" />
+              <figcaption>
+                <h5>damsel "the sequal"</h5>
+                <p>Lorem, ipsum dolor.</p>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div className="rate-content">
+            <figure>
+              <img src={biggame} alt=" john wick" />
+              <figcaption>
+                <h5>big game</h5>
+                <p>Lorem, ipsum dolor.</p>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div className="rate-content">
+            <figure>
+              <img src={the_greatwall} alt=" john wick" />
+              <figcaption>
+                <h5>the great wall s02</h5>
+                <p>Lorem, ipsum dolor.</p>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+                <span className="material-symbols-outlined star">star</span>
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </div>

@@ -1,6 +1,6 @@
 .latest-container {
   text-transform: capitalize;
-  padding: .4rem;
+  padding: 0.4rem;
 }
 .latest-recomendations {
   margin-top: 0.5rem;
@@ -9,8 +9,8 @@
   align-items: center;
 }
 .latest {
-  width: 134px;
-  height: 120px;
+  width: 151px;
+  height: 145px;
   border-radius: 20px;
   overflow: hidden;
   cursor: pointer;
@@ -23,7 +23,7 @@
 }
 .latest-details {
   position: absolute;
-  top: 10%;
+  top: 100%;
   background: #1414147e;
   backdrop-filter: blur(3px);
   width: 100%;
@@ -36,4 +36,18 @@
 }
 .latest:hover {
   transform: scale(1.1);
+}
+.latest:hover .latest-details {
+  top: 60%;
+}
+
+@media screen and (max-width: 768px) {
+  .latest-recomendations {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    /* background: red; */
+    padding: 0 1rem;
+    margin-bottom: .5rem;
+  }
 }

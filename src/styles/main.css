@@ -1,6 +1,9 @@
 .maincontent{
-    /* background-color: red; */
-    width: 53rem;
-    padding: .7rem;
-    /* margin-top: -8rem; */
+    padding: 0.7rem;
+}
+
+@media screen and (max-width:768px) {
+  .maincontent{
+    padding: 0;
+  }  
 }

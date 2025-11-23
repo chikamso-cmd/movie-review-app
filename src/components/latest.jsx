@@ -5,6 +5,7 @@ import dolittle from "../assets/dolittle.jfif";
 
 
 const Latest = () => {
+
     return (
       <div className="latest-container">
         <h4> latest movie </h4>
@@ -13,7 +14,37 @@ const Latest = () => {
             <img src={dolittle} alt="latest" />
             <div className="latest-details">
               <figcaption>
-                <h4 className="title">movie name</h4>
+                <h4 className="title">DOLITTLE</h4>
+                <h5> lorem ipsuim</h5>
+              </figcaption>
+              <p>55 5 stars rating </p>
+            </div>
+          </div>
+          <div className="latest">
+            <img src={dolittle} alt="latest" />
+            <div className="latest-details">
+              <figcaption>
+                <h4 className="title">DOLITTLE</h4>
+                <h5> lorem ipsuim</h5>
+              </figcaption>
+              <p>55 5 stars rating </p>
+            </div>
+          </div>
+          <div className="latest">
+            <img src={dolittle} alt="latest" />
+            <div className="latest-details">
+              <figcaption>
+                <h4 className="title">DOLITTLE</h4>
+                <h5> lorem ipsuim</h5>
+              </figcaption>
+              <p>55 5 stars rating </p>
+            </div>
+          </div>
+          <div className="latest">
+            <img src={dolittle} alt="latest" />
+            <div className="latest-details">
+              <figcaption>
+                <h4 className="title">DOLITTLE</h4>
                 <h5> lorem ipsuim</h5>
               </figcaption>
               <p>55 5 stars rating </p>
@@ -23,5 +54,5 @@ const Latest = () => {
       </div>
     );
 }
- 
+
 export default Latest;

@@ -74,3 +74,31 @@
     transform: translateX(0);
   }
 }
+
+/* media queries  */
+@media screen and (max-width: 768px){
+  .slider {
+    margin-top: .5rem;
+  position: relative;
+  width: 93%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 50px;
+  /* margin-left: 10%; */
+}
+.slides {
+  position: absolute;
+  width: 300%;
+  height: 100%;
+  animation: slide 50s infinite;
+  cursor: pointer;
+  transition: all ease-in-out 10s;
+}
+.slide {
+  position: relative;
+  width: 33.33%;
+  height: 100%;
+  float: left;
+  
+}
+}

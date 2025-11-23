@@ -3,15 +3,18 @@
 }
 .container {
   background: var(--bg-color);
-  /* height: 100vh; */
-  width: 900px;
+  width: 100%;
   color: #fff;
   border-bottom-right-radius: 0.8rem;
   border-bottom-left-radius: 0.8rem;
 }
 .body {
   display: flex;
-  /* align-items: center; */
-  /* gap: 1rem; */
-  /* padding: 1rem; */
+  width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .body {
+    flex-direction: column;
+  }
 }
